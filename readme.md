@@ -1,54 +1,110 @@
-# Uber Trip Analysis | End-to-End Data Analytics
+# 🚕 Uber Trip Analysis | End-to-End Data Analytics Project
 
-## Project Overview
-This project analyzes Uber trip data to identify booking patterns, revenue trends, vehicle performance, payment preferences and peak demand periods.
+An end-to-end data analytics project analyzing Uber trip records using Python, MySQL, and Power BI to discover business insights, booking patterns, revenue trends, and customer payment preferences.
 
-## Tools & Technologies
-- Python
-- Pandas and NumPy
-- Matplotlib and Seaborn
-- MySQL
-- SQLAlchemy
-- Power BI
-- VS Code
+## 📌 Project Overview
 
-## Project Workflow
-1. Data collection
+This project analyzes 103,728 Uber trip records from June 2024.
+
+The objective is to transform raw trip data into meaningful business insights through data cleaning, SQL analysis, Python analytics, and interactive Power BI dashboards.
+
+## 🛠️ Tools & Technologies
+
+- **Python:** Pandas, NumPy
+- **Data Visualization:** Matplotlib, Seaborn
+- **Database:** MySQL
+- **Database Integration:** SQLAlchemy, PyMySQL
+- **Business Intelligence:** Power BI
+- **Development Environment:** VS Code
+
+## 🔄 Project Workflow
+
+1. Data collection and exploration
 2. Data cleaning using Python
-3. MySQL database integration
-4. Exploratory Data Analysis
-5. Data visualization
-6. Power BI dashboard development
-7. Business insights and recommendations
+3. Database integration using MySQL
+4. SQL queries and business analysis
+5. Exploratory Data Analysis (EDA)
+6. Python data visualization
+7. Power BI dashboard development
+8. Business insights and conclusions
 
-## Key Insights
-- Total trips analyzed: 103,728
-- Peak booking hour: 3 PM
-- Highest-revenue vehicle: UberX
-- Most-used payment method: Uber Pay
-- Weekday trips: 65,900
+## 📊 Key Analysis
 
-## Power BI Dashboard
-The dashboard contains three pages:
+### 1. Revenue Analysis
+- Total revenue analysis
+- Revenue by vehicle type
+- Average fare analysis
 
-### 1. Overview Analysis
-KPIs, revenue analysis, vehicle performance and location analysis.
+### 2. Time-Based Analysis
+- Hourly booking trends
+- Daily booking patterns
+- Weekday vs weekend comparison
+- Peak demand hour identification
 
-### 2. Time Analysis
-Hourly booking trends, weekday analysis and booking distribution by hour and day.
+### 3. Vehicle Analysis
+- Booking distribution by vehicle
+- Revenue contribution by vehicle
+- Vehicle performance comparison
 
-### 3. Details
-Detailed trip-level records and booking information.
+### 4. Payment Analysis
+- Payment method distribution
+- Payment preferences
+- Transaction percentage analysis
 
-## Python Visualizations
-Includes:
-- Hourly trip analysis
-- Payment distribution
-- Vehicle revenue analysis
-- Weekday analysis
+### 5. Location Analysis
+- Top pickup locations
+- Top drop-off locations
+- Location-based booking patterns
 
-## Project Outcome
-Developed an end-to-end analytics workflow combining Python, MySQL and Power BI to transform raw trip data into meaningful business insights.
+## 📈 Power BI Dashboard
 
-## Author
-Data Analyst Portfolio Project
+The interactive Power BI report contains three pages:
+
+- Overview Analysis
+- Time Analysis
+- Details
+
+## 🐍 Python Visualizations
+
+Generated charts include:
+
+- Hourly Trip Analysis
+- Payment Distribution
+- Vehicle Revenue Analysis
+- Weekday Analysis
+
+## 📁 Project Files
+
+| File | Description |
+|---|---|
+| `data_cleaning.py` | Data cleaning |
+| `data_inspection.py` | Data inspection |
+| `database.py` | MySQL connection |
+| `eda_analysis.py` | Exploratory analysis |
+| `advanced_analysis.py` | Advanced business analysis |
+| `visualization.py` | Python charts |
+| `queries.sql` | SQL queries |
+| `requirements.txt` | Python dependencies |
+| `uber project.pbix` | Power BI dashboard |
+
+## 💡 Business Insights
+
+- Identified peak booking hours.
+- Compared weekday and weekend demand.
+- Analyzed revenue contribution across vehicle categories.
+- Identified the most frequently used payment method.
+- Examined high-demand pickup and drop-off locations.
+
+## 🎯 Project Objective
+
+To demonstrate practical data analytics skills by combining Python, SQL, and Power BI in a complete real-world analytics workflow.
+
+## 👨‍💻 Author
+
+**Prasa2005**
+
+GitHub: https://github.com/Prasa2005
+
+---
+
+⭐ If you find this project useful, consider giving it a star!
