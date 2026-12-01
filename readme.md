@@ -112,10 +112,10 @@ GitHub: https://github.com/Prasa2005
 ## 📊 Power BI Dashboard
 
 ### 1. Overview Analysis
-![Overview Dashboard](overview%20Alalysis.png)
+![Overview Dashboard](overviewAlalysis.png)
 
 ### 2. Time Analysis
-![Time Analysis](Time%20Analysis.png)
+![Time Analysis](TimeAnalysis.png)
 
 ### 3. Details Dashboard
 ![Details Dashboard](Details.png)
